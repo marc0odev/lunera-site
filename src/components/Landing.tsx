@@ -7,6 +7,7 @@ import {
   CONTACT,
   CONTACT_PHONE_LABEL,
   SURVEY,
+  STORY_VIDEO_URL,
   VIDEO_URL,
   vcard,
 } from "@/data/contact";
@@ -212,6 +213,9 @@ export default function Landing() {
                   <span className="block">{t("ab.title")}</span>
                   <span className="block text-accent">{t("ab.accent")}</span>
                 </h1>
+                <p className="mt-3 text-[11px] uppercase tracking-[0.18em] text-muted">
+                  {t("ab.proto")}
+                </p>
               </Reveal>
               <Reveal delay={120} className="md:pt-9">
                 <p className="max-w-[510px] text-base leading-[1.65] text-muted sm:text-[17px]">
@@ -312,8 +316,27 @@ export default function Landing() {
                 </p>
               </div>
             </div>
-            <p className="px-6 pb-14 text-center text-xs text-muted">
+            <p className="px-6 text-center text-xs text-muted">
               {t("concept")}
+            </p>
+            <p className="px-6 pt-6 pb-14 text-center">
+              <a
+                href={STORY_VIDEO_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 border-b border-line pb-1 text-sm font-medium text-foreground hover:border-accent hover:text-accent"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="14"
+                  height="14"
+                  aria-hidden="true"
+                  fill="currentColor"
+                >
+                  <path d="M8 5.5v13l11-6.5z" />
+                </svg>
+                {t("ab.video")}
+              </a>
             </p>
           </Reveal>
         </section>

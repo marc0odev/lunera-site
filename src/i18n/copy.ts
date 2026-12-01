@@ -1442,6 +1442,15 @@ const rows: Row[] = [
     "Lunera se construit pour relier ce que vous ressentez à des informations dans le temps, dans le respect de la singularité de chaque femme.",
     "Lunera wird entwickelt, um Ihr Empfinden mit Informationen im Zeitverlauf zu verbinden – mit Respekt für die Einzigartigkeit jeder Frau.",
   ],
+  ["ab.proto", "Protótipo", "Prototype", "Prototipo", "Prototype", "Prototyp"],
+  [
+    "ab.video",
+    "Clique aqui para ver o vídeo",
+    "Click here for the video",
+    "Haz clic aquí para ver el video",
+    "Cliquez ici pour voir la vidéo",
+    "Hier klicken für das Video",
+  ],
 ];
 const idx: Record<Lang, number> = { PT: 1, EN: 2, ES: 3, FR: 4, DE: 5 };
 export const copy = Object.fromEntries(
