@@ -316,27 +316,8 @@ export default function Landing() {
                 </p>
               </div>
             </div>
-            <p className="px-6 text-center text-xs text-muted">
+            <p className="px-6 pb-14 text-center text-xs text-muted">
               {t("concept")}
-            </p>
-            <p className="px-6 pt-6 pb-14 text-center">
-              <a
-                href={STORY_VIDEO_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 border-b border-line pb-1 text-sm font-medium text-foreground hover:border-accent hover:text-accent"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  width="14"
-                  height="14"
-                  aria-hidden="true"
-                  fill="currentColor"
-                >
-                  <path d="M8 5.5v13l11-6.5z" />
-                </svg>
-                {t("ab.video")}
-              </a>
             </p>
           </Reveal>
         </section>
@@ -521,6 +502,25 @@ export default function Landing() {
                 </h2>
                 <p className="mx-auto mt-5 max-w-[38em] text-lg leading-relaxed text-muted">
                   {t("sol.sub")}
+                </p>
+                <p className="mt-6 text-center">
+                  <a
+                    href={STORY_VIDEO_URL}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 border-b border-line pb-1 text-sm font-medium text-foreground hover:border-accent hover:text-accent"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="14"
+                      height="14"
+                      aria-hidden="true"
+                      fill="currentColor"
+                    >
+                      <path d="M8 5.5v13l11-6.5z" />
+                    </svg>
+                    {t("ab.video")}
+                  </a>
                 </p>
               </div>
             </Reveal>
